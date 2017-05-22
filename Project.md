@@ -1,0 +1,9 @@
+# Project
+
+## Problem Statement
+In 1950 atmospheric carbon dioxide increased to levels it had never reached in the last 400 000 years. Ever since then, it has been increasing rapidly. There is no question that this increase has resulted in Earth’s average surface temperature rising by about 2.0 degrees Fahrenheit since the late 19th century. Alongside with this, in the last two decades, the rate at which sea level rises is doubled compared to that of the previous century. Climate change is here today. It is one of the biggest threats to life as we know it and soon no one will be able to ignore it.
+
+## My Project
+I will create a web application that will show people what their impact on the environment is and how to change their daily activities to minimize it. Possibly with the help of future employees, I will do environmental research and continuously learn from user feedback to develop and further improve the application.
+I hope to use some of NASA's open APIs. One of the APIs I would like to use is EOSDIS https://api.nasa.gov/api.html#EONET.
+My domain objects will be information on how people can reduce their impact on the environment and also personalized profiles that will enable them to make changes to their lives so that they can be more environmentally friendly. I will have two types of users - original and referred. The original users will be users who have come the the application based on advertisement, because they have searched for it or by chance. On the other side, referred users will be users who have been referred by someone who would have been with us for longer. I will try to be building a community and people will be able to create friends also if somebody has referred someone else there will be a special relationship between these two users.
