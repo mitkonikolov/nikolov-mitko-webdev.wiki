@@ -16,4 +16,4 @@
 * Many to many relationship : users can make many commitments.
 
 ## UML Diagram
-https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/General%20UML%20Diagram.png
+![](https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/General%20UML%20Diagram.png)
