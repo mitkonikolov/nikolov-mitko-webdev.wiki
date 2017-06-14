@@ -1,4 +1,4 @@
-# Project Assignment 2 : UML Design
+# UML Design
 
 ## Roles:
 * Admin
