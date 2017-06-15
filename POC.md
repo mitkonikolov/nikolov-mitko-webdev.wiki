@@ -6,6 +6,9 @@ I am using [NASA's EONET API](https://api.nasa.gov/api.html#EONET) to obtain dat
 ## Initial testing with Postman
 The API does not require authentication which was a plus as it allowed me to start using it immediately. My initial testing was performed using Postman. In this way I understood how the API works very fast and then used this knowledge when writing the code.
 
+## Link to Postman collection used for initial testing
+https://www.getpostman.com/collections/fa2b7c94062576c58153
+
 ## Experiment description
 As asked in the assignment, I created client services to experiment with the API. The functionally that I implemented so far is:
 * A search button retrieving information about all available categories of events.
