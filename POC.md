@@ -13,3 +13,6 @@ As asked in the assignment, I created client services to experiment with the API
 * Once they have selected a category, they can type in a number of days in a search field and click on a search button. 
 * By clicking on this search button, they obtain a list of events from the selected category that happened not earlier than the number of days they entered in the search box.
 * They can click on each of the events on the list which will take them to a page showing them details about the selected event.
+
+## Link to experiments
+https://nikolov-mitko-webdev.herokuapp.com/project/index.html#!/
