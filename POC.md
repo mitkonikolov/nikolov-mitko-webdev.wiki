@@ -1,1 +1,1 @@
-# POC
+# Proof of concept
