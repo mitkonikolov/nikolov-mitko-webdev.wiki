@@ -21,4 +21,4 @@ As asked in the assignment, I created client services to experiment with the API
 https://nikolov-mitko-webdev.herokuapp.com/project/index.html#!/
 
 ## Experiment demonstration
-![](https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/public/project/POC.gif)
+![](https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/public/project/demos/POC.gif)
