@@ -30,4 +30,4 @@ A user can commit to a goal.
 6. Click on the name of the goal and you will see your name at the details page too.
 
 ### Demo
-https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/public/project/demos/User-User%20Rel%20Demo.gif
+![](https://github.com/mitkonikolov/nikolov-mitko-webdev/blob/master/public/project/demos/User-User%20Rel%20Demo.gif)
