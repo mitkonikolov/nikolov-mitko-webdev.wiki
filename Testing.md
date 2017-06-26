@@ -94,3 +94,38 @@ the categories available through the Search API functionality. Type for example:
 7. Enter a number in the search box representing for how many days in the past do you want to search for this event
 8. Click on the search button
 9. Click on any event
+10. You will see detailed information of this event that is being fetched from NASA's EONET API
+11. You will see a section called "Goals on our platform that aim to prevent such events". Under this section, you will see all goals on the platform that aim to reduce problems of the same category as this event is. Essentially, you will see a list of all goals on the platform that aim to prevent the type of event you are looking at.
+**Option 2**
+1. Log in as any user
+2. Click on "Search Natural Events"
+3. Repeat steps 3 through 11 of **Option 1** of this test
+
+### An admin creates a user
+1. Log in as admin
+2. Click on "Manage Users"
+3. Click on "Create new user"
+4. Enter username and password (verifying password is required)
+5. Click on Create user
+
+### An admin lists all users
+1. Log in as admin
+2. Click on "Manage Users"
+3. You will see a list of all available users
+4. You will be able to search the list by username
+5. The list will change it's content and length dynamically
+
+### An admin edits/updates a particular user
+1. Log in as admin
+2. Click on "Manage Users"
+3. You will see a list of all available users
+4. Click on "Make Admin" to change the user's role to "admin" or "Make User" to change their role to "user"
+5. Click on the user's username
+6. You will be able to update the user's first name, last name and email.
+7. When you have made the desired changes, click on the check mark in the upper right corner of the window
+
+### An admin removes a user
+1. Log in as admin
+2. Click on "Manage Users"
+3. You will see a list of all available users
+4. Click on "Delete" for the user you would like to delte
