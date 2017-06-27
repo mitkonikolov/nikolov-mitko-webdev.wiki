@@ -64,6 +64,7 @@ the categories available through the Search API functionality. Type for example:
 **Option 1**
 1. Log in as any user
 2. On the Profile page, you will see a section called "You are sharing commitments with". Under this row, all users you are sharing commitments with will be listed
+
 **Option 2**
 1. Log in as any user
 2. Click on "Users I am sharing with"
@@ -77,6 +78,7 @@ the categories available through the Search API functionality. Type for example:
 **Option 1**
 1. Log in as any user
 2. On the Profile page, you will see a section called "Commitments". Under this row, all goals you have committed to will be listed
+
 **Option 2**
 1. Log in as any user
 2. Click on "My goals"
@@ -96,6 +98,7 @@ the categories available through the Search API functionality. Type for example:
 9. Click on any event
 10. You will see detailed information of this event that is being fetched from NASA's EONET API
 11. You will see a section called "Goals on our platform that aim to prevent such events". Under this section, you will see all goals on the platform that aim to reduce problems of the same category as this event is. Essentially, you will see a list of all goals on the platform that aim to prevent the type of event you are looking at.
+
 **Option 2**
 1. Log in as any user
 2. Click on "Search Natural Events"
